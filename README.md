@@ -132,6 +132,7 @@ for transparency. All are MIT licensed.
 
 ## Datasets
 
+- [AI answers in Brazil study (DeepMetric)](https://deepmetric.com.br/estudo-respostas-de-ia-no-brasil) - Study, in Brazilian Portuguese, of 15,051 answers from ChatGPT, Gemini, Google AI Mode and Google AI Overview about 107 brands and 620 questions, with method, limits and an aggregated CSV. 2026.
 - [AI citation of Brazilian small business websites (Lucas Ferraz)](https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/) - Study with a DOI, in Brazilian Portuguese, on which pages of four small business websites AI systems cited, with method and limitations. By the author, 2026.
 - [Benchmark of GEO agencies in AI answers (Lucas Ferraz)](https://lucasferraz.com/estudos/benchmark-agencias-geo-2026-09/) - Research record, in Brazilian Portuguese, on Brazilian GEO agencies in AI answers, with method, open data and limitations. By the author, 2026.
 - [Benchmark of lawyers in AI answers (Lucas Ferraz)](https://lucasferraz.com/estudos/benchmark-advocacia-ia-2026-09/) - Research record, in Brazilian Portuguese, on lawyers cited by five AI surfaces in dated rounds, with method, open data and limitations. By the author, 2026.

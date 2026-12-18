@@ -135,6 +135,7 @@ com essa indicação, por transparência. Todas têm licença MIT.
 
 - [Common Crawl](https://commoncrawl.org/) - Repositório aberto e gratuito de dados de rastreamento da web, que qualquer pessoa pode baixar e analisar. Acesso em 2026.
 - [Como sistemas de IA citam sites de PMEs brasileiras (Lucas Ferraz)](https://lucasferraz.com/estudos/como-sistemas-de-ia-citam-sites-de-pequenas-empresas-brasileiras/) - Estudo com DOI sobre quais páginas de quatro sites de pequenas empresas os sistemas de IA citaram, com método e limitações. Do autor, 2026.
+- [Estudo de respostas de IA no Brasil (DeepMetric)](https://deepmetric.com.br/estudo-respostas-de-ia-no-brasil) - Estudo com 15.051 respostas do ChatGPT, Gemini, Google AI Mode e Google AI Overview sobre 107 marcas e 620 perguntas, com método, limites e CSV agregado. 2026.
 - [GEO-bench](https://huggingface.co/datasets/GEO-Optim/geo-bench) - Benchmark de consultas publicado com o artigo de GEO para medir a visibilidade das fontes em respostas generativas. CC BY-SA 4.0, 2025.
 - [MS MARCO](https://microsoft.github.io/msmarco/) - Conjuntos de dados da Microsoft, em larga escala, de ranqueamento de passagens e documentos, feitos a partir de perguntas reais do Bing. 2016.
 - [Natural Questions](https://ai.google.com/research/NaturalQuestions) - Perguntas reais da busca do Google com respostas da Wikipedia, benchmark padrão de perguntas e respostas de domínio aberto. 2019.
